@@ -1,6 +1,6 @@
 cask "deepsnap" do
-  version "1.1.1"
-  sha256 "1d95c22581929f12412f7679c0cae3a92d60fe8ca72f5477914d767d61857000"
+  version "1.1.2"
+  sha256 "8ba3b3208c6389867de50e3e4b02e82557714c20a87dc9f9d7a1d42b9bdca30a"
 
   url "https://github.com/deeplabua/deepsnap-releases/releases/download/v#{version}/DeepSnap-#{version}.dmg"
   name "DeepSnap"
